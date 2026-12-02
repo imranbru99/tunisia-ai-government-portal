@@ -1,0 +1,630 @@
+{
+  "name": "Tunisia",
+  "slug": "tunisia",
+  "iso2": "TN",
+  "accent": "#E70013",
+  "capital": "Tunis",
+  "officialName": "Republic of Tunisia",
+  "tagline": "Carthage and the Casbah under President Kais Saied",
+  "population": "≈12 million",
+  "departmentsOnline": 10,
+  "languages": [
+    "Arabic",
+    "French"
+  ],
+  "heroVariant": "classic",
+  "valueProps": [
+    "Follows the Casbah cabinet under President Kais Saied and Prime Minister Sara Zaafarani",
+    "Uses governorates, delegations and sectors",
+    "Names CNAM and the baccalauréat"
+  ],
+  "priorityServices": [
+    "health",
+    "education",
+    "higher",
+    "finance",
+    "interior",
+    "justice"
+  ],
+  "nationalFocus": "CNAM health cover, the baccalauréat, and interior-ministry identity documents.",
+  "geo": {
+    "levels": [
+      "Governorate",
+      "Delegation",
+      "Sector"
+    ],
+    "regions": [
+      {
+        "name": "Tunis",
+        "districts": [
+          {
+            "name": "Bab Bhar",
+            "areas": [
+              "Medina"
+            ]
+          },
+          {
+            "name": "El Menzah",
+            "areas": [
+              "El Menzah"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Ariana",
+        "districts": [
+          {
+            "name": "Ariana Ville",
+            "areas": [
+              "Ariana"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Sfax",
+        "districts": [
+          {
+            "name": "Sfax Ville",
+            "areas": [
+              "Sfax Medina"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Sousse",
+        "districts": [
+          {
+            "name": "Sousse Ville",
+            "areas": [
+              "Sousse"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Kairouan",
+        "districts": [
+          {
+            "name": "Kairouan Nord",
+            "areas": [
+              "Kairouan"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Médenine",
+        "districts": [
+          {
+            "name": "Djerba Houmt Souk",
+            "areas": [
+              "Houmt Souk"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Tataouine",
+        "districts": [
+          {
+            "name": "Tataouine Nord",
+            "areas": [
+              "Tataouine"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Bizerte",
+        "districts": [
+          {
+            "name": "Bizerte Nord",
+            "areas": [
+              "Bizerte"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Presidential republic. The president is head of state and directs the executive with a prime minister and cabinet.",
+  "executive": "Checked 2 December 2026: Kais Saied is president of Tunisia. Sara Zaafarani has been prime minister since 2025, after Kamel Madouri's tenure ended in March 2025.",
+  "repoDescription": "Citizen desk for Tunisia following the government at the Casbah under President Kais Saied and Prime Minister Sara Zaafarani, including health and education. By Imran Ahmed (imrandev.bd).",
+  "sources": [
+    "https://www.pm.gov.tn/",
+    "https://www.santetunisie.rns.tn/"
+  ],
+  "ministries": [
+    {
+      "slug": "health",
+      "name": "Ministry of Health",
+      "icon": "HeartPulse",
+      "description": "The health ministry runs public hospitals and works with CNAM, the national health-insurance fund.",
+      "services": [
+        {
+          "name": "CNAM cover",
+          "description": "CNAM cover is handled by Ministry of Health for a resident of Tunisia."
+        },
+        {
+          "name": "Public hospital appointment",
+          "description": "Public hospital appointment is handled by Ministry of Health for a resident of Tunisia."
+        },
+        {
+          "name": "Public-health notice",
+          "description": "Public-health notice is handled by Ministry of Health for a resident of Tunisia."
+        }
+      ],
+      "commonIssues": [
+        "CNAM cover does not show the applicant in Tunisia",
+        "Public hospital appointment was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Health record"
+      ],
+      "documentTips": [
+        "Start CNAM cover only after the identity document matches the spelling held by Ministry of Health.",
+        "Keep the receipt for Public hospital appointment; local counters in Tunisia ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File CNAM cover",
+          "steps": [
+            {
+              "title": "Confirm CNAM cover",
+              "body": "Check that Ministry of Health is the body that accepts CNAM cover for a resident of Tunisia, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for CNAM cover. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit CNAM cover and save the reference number. Use it if you later ask about Public-health notice."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "education",
+      "name": "Ministry of Education",
+      "icon": "GraduationCap",
+      "description": "The education ministry runs basic and secondary schools and the baccalauréat. Higher education is a separate ministry.",
+      "services": [
+        {
+          "name": "Baccalauréat session",
+          "description": "Baccalauréat session is handled by Ministry of Education for a resident of Tunisia."
+        },
+        {
+          "name": "School certificate",
+          "description": "School certificate is handled by Ministry of Education for a resident of Tunisia."
+        },
+        {
+          "name": "School transfer file",
+          "description": "School transfer file is handled by Ministry of Education for a resident of Tunisia."
+        }
+      ],
+      "commonIssues": [
+        "Baccalauréat session does not show the applicant in Tunisia",
+        "School certificate was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Education record"
+      ],
+      "documentTips": [
+        "Start Baccalauréat session only after the identity document matches the spelling held by Ministry of Education.",
+        "Keep the receipt for School certificate; local counters in Tunisia ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Baccalauréat session",
+          "steps": [
+            {
+              "title": "Confirm Baccalauréat session",
+              "body": "Check that Ministry of Education is the body that accepts Baccalauréat session for a resident of Tunisia, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Baccalauréat session. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Baccalauréat session and save the reference number. Use it if you later ask about School transfer file."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "higher",
+      "name": "Ministry of Higher Education and Scientific Research",
+      "icon": "University",
+      "description": "Higher education and scientific research cover universities and degree recognition.",
+      "services": [
+        {
+          "name": "University registration",
+          "description": "University registration is handled by Ministry of Higher Education and Scientific Research for a resident of Tunisia."
+        },
+        {
+          "name": "Degree equivalence",
+          "description": "Degree equivalence is handled by Ministry of Higher Education and Scientific Research for a resident of Tunisia."
+        },
+        {
+          "name": "Research call",
+          "description": "Research call is handled by Ministry of Higher Education and Scientific Research for a resident of Tunisia."
+        }
+      ],
+      "commonIssues": [
+        "University registration does not show the applicant in Tunisia",
+        "Degree equivalence was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Higher Education and Scientific Research record"
+      ],
+      "documentTips": [
+        "Start University registration only after the identity document matches the spelling held by Ministry of Higher Education and Scientific Research.",
+        "Keep the receipt for Degree equivalence; local counters in Tunisia ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File University registration",
+          "steps": [
+            {
+              "title": "Confirm University registration",
+              "body": "Check that Ministry of Higher Education and Scientific Research is the body that accepts University registration for a resident of Tunisia, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for University registration. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit University registration and save the reference number. Use it if you later ask about Research call."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "finance",
+      "name": "Ministry of Finance",
+      "icon": "Banknote",
+      "description": "Finance covers the budget, tax and customs. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "Tax filing",
+          "description": "Tax filing is handled by Ministry of Finance for a resident of Tunisia."
+        },
+        {
+          "name": "Customs declaration",
+          "description": "Customs declaration is handled by Ministry of Finance for a resident of Tunisia."
+        },
+        {
+          "name": "Treasury payment",
+          "description": "Treasury payment is handled by Ministry of Finance for a resident of Tunisia."
+        }
+      ],
+      "commonIssues": [
+        "Tax filing does not show the applicant in Tunisia",
+        "Customs declaration was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Finance record"
+      ],
+      "documentTips": [
+        "Start Tax filing only after the identity document matches the spelling held by Ministry of Finance.",
+        "Keep the receipt for Customs declaration; local counters in Tunisia ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Tax filing",
+          "steps": [
+            {
+              "title": "Confirm Tax filing",
+              "body": "Check that Ministry of Finance is the body that accepts Tax filing for a resident of Tunisia, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Tax filing. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Tax filing and save the reference number. Use it if you later ask about Treasury payment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "interior",
+      "name": "Ministry of the Interior",
+      "icon": "Shield",
+      "description": "The interior ministry issues the national identity card and covers the police and civil status.",
+      "services": [
+        {
+          "name": "National identity card",
+          "description": "National identity card is handled by Ministry of the Interior for a resident of Tunisia."
+        },
+        {
+          "name": "Civil status extract",
+          "description": "Civil status extract is handled by Ministry of the Interior for a resident of Tunisia."
+        },
+        {
+          "name": "Police report",
+          "description": "Police report is handled by Ministry of the Interior for a resident of Tunisia."
+        }
+      ],
+      "commonIssues": [
+        "National identity card does not show the applicant in Tunisia",
+        "Civil status extract was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of the Interior record"
+      ],
+      "documentTips": [
+        "Start National identity card only after the identity document matches the spelling held by Ministry of the Interior.",
+        "Keep the receipt for Civil status extract; local counters in Tunisia ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File National identity card",
+          "steps": [
+            {
+              "title": "Confirm National identity card",
+              "body": "Check that Ministry of the Interior is the body that accepts National identity card for a resident of Tunisia, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for National identity card. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit National identity card and save the reference number. Use it if you later ask about Police report."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "justice",
+      "name": "Ministry of Justice",
+      "icon": "Scale",
+      "description": "Justice covers the courts, the prison administration and legal aid pointers. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "Court filing",
+          "description": "Court filing is handled by Ministry of Justice for a resident of Tunisia."
+        },
+        {
+          "name": "Criminal record extract",
+          "description": "Criminal record extract is handled by Ministry of Justice for a resident of Tunisia."
+        },
+        {
+          "name": "Legal aid enquiry",
+          "description": "Legal aid enquiry is handled by Ministry of Justice for a resident of Tunisia."
+        }
+      ],
+      "commonIssues": [
+        "Court filing does not show the applicant in Tunisia",
+        "Criminal record extract was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Justice record"
+      ],
+      "documentTips": [
+        "Start Court filing only after the identity document matches the spelling held by Ministry of Justice.",
+        "Keep the receipt for Criminal record extract; local counters in Tunisia ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Court filing",
+          "steps": [
+            {
+              "title": "Confirm Court filing",
+              "body": "Check that Ministry of Justice is the body that accepts Court filing for a resident of Tunisia, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Court filing. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Court filing and save the reference number. Use it if you later ask about Legal aid enquiry."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "agriculture",
+      "name": "Ministry of Agriculture, Water Resources and Fisheries",
+      "icon": "Wheat",
+      "description": "Agriculture, water and fisheries are one ministry. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "Farmer support",
+          "description": "Farmer support is handled by Ministry of Agriculture, Water Resources and Fisheries for a resident of Tunisia."
+        },
+        {
+          "name": "Water user association",
+          "description": "Water user association is handled by Ministry of Agriculture, Water Resources and Fisheries for a resident of Tunisia."
+        },
+        {
+          "name": "Fishing licence",
+          "description": "Fishing licence is handled by Ministry of Agriculture, Water Resources and Fisheries for a resident of Tunisia."
+        }
+      ],
+      "commonIssues": [
+        "Farmer support does not show the applicant in Tunisia",
+        "Water user association was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Agriculture, Water Resources and Fisheries record"
+      ],
+      "documentTips": [
+        "Start Farmer support only after the identity document matches the spelling held by Ministry of Agriculture, Water Resources and Fisheries.",
+        "Keep the receipt for Water user association; local counters in Tunisia ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Farmer support",
+          "steps": [
+            {
+              "title": "Confirm Farmer support",
+              "body": "Check that Ministry of Agriculture, Water Resources and Fisheries is the body that accepts Farmer support for a resident of Tunisia, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Farmer support. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Farmer support and save the reference number. Use it if you later ask about Fishing licence."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "social",
+      "name": "Ministry of Social Affairs",
+      "icon": "HandHeart",
+      "description": "Social affairs covers social security coordination and social programmes. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "Social security file",
+          "description": "Social security file is handled by Ministry of Social Affairs for a resident of Tunisia."
+        },
+        {
+          "name": "Social aid application",
+          "description": "Social aid application is handled by Ministry of Social Affairs for a resident of Tunisia."
+        },
+        {
+          "name": "Labour inspection pointer",
+          "description": "Labour inspection pointer is handled by Ministry of Social Affairs for a resident of Tunisia."
+        }
+      ],
+      "commonIssues": [
+        "Social security file does not show the applicant in Tunisia",
+        "Social aid application was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Social Affairs record"
+      ],
+      "documentTips": [
+        "Start Social security file only after the identity document matches the spelling held by Ministry of Social Affairs.",
+        "Keep the receipt for Social aid application; local counters in Tunisia ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Social security file",
+          "steps": [
+            {
+              "title": "Confirm Social security file",
+              "body": "Check that Ministry of Social Affairs is the body that accepts Social security file for a resident of Tunisia, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Social security file. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Social security file and save the reference number. Use it if you later ask about Labour inspection pointer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "transport",
+      "name": "Ministry of Transport",
+      "icon": "Train",
+      "description": "Transport covers roads, rail and the technical vehicle inspection. Official guidance names the programme, the office that accepts it, and the document that must match the civil register.",
+      "services": [
+        {
+          "name": "Driving licence file",
+          "description": "Driving licence file is handled by Ministry of Transport for a resident of Tunisia."
+        },
+        {
+          "name": "Vehicle inspection",
+          "description": "Vehicle inspection is handled by Ministry of Transport for a resident of Tunisia."
+        },
+        {
+          "name": "Rail complaint",
+          "description": "Rail complaint is handled by Ministry of Transport for a resident of Tunisia."
+        }
+      ],
+      "commonIssues": [
+        "Driving licence file does not show the applicant in Tunisia",
+        "Vehicle inspection was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Transport record"
+      ],
+      "documentTips": [
+        "Start Driving licence file only after the identity document matches the spelling held by Ministry of Transport.",
+        "Keep the receipt for Vehicle inspection; local counters in Tunisia ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Driving licence file",
+          "steps": [
+            {
+              "title": "Confirm Driving licence file",
+              "body": "Check that Ministry of Transport is the body that accepts Driving licence file for a resident of Tunisia, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Driving licence file. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Driving licence file and save the reference number. Use it if you later ask about Rail complaint."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "foreign",
+      "name": "Ministry of Foreign Affairs",
+      "icon": "Globe",
+      "description": "Foreign affairs runs Tunisian missions and consular help. Passports are coordinated with the interior ministry.",
+      "services": [
+        {
+          "name": "Consular assistance",
+          "description": "Consular assistance is handled by Ministry of Foreign Affairs for a resident of Tunisia."
+        },
+        {
+          "name": "Document legalisation",
+          "description": "Document legalisation is handled by Ministry of Foreign Affairs for a resident of Tunisia."
+        },
+        {
+          "name": "Mission appointment",
+          "description": "Mission appointment is handled by Ministry of Foreign Affairs for a resident of Tunisia."
+        }
+      ],
+      "commonIssues": [
+        "Consular assistance does not show the applicant in Tunisia",
+        "Document legalisation was sent to an office that does not handle it",
+        "The name on the identity paper does not match the Ministry of Foreign Affairs record"
+      ],
+      "documentTips": [
+        "Start Consular assistance only after the identity document matches the spelling held by Ministry of Foreign Affairs.",
+        "Keep the receipt for Document legalisation; local counters in Tunisia ask for that reference."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Consular assistance",
+          "steps": [
+            {
+              "title": "Confirm Consular assistance",
+              "body": "Check that Ministry of Foreign Affairs is the body that accepts Consular assistance for a resident of Tunisia, and that the file belongs at this desk rather than another ministry."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "Prepare the identity document and any supporting paper named for Consular assistance. Names, dates and registration numbers must match the civil record before the file is accepted."
+            },
+            {
+              "title": "File and keep the reference",
+              "body": "Submit Consular assistance and save the reference number. Use it if you later ask about Mission appointment."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
